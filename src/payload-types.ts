@@ -147,7 +147,11 @@ export interface UserAuthOperations {
  */
 export interface Page {
   id: string;
+  /**
+   * This is a test description
+   */
   title: string;
+  testImportMaps4?: boolean | null;
   hero: {
     type: 'none' | 'highImpact' | 'mediumImpact' | 'lowImpact';
     richText?: {
@@ -550,6 +554,7 @@ export interface ArchiveBlock {
 export interface FormBlock {
   form: string | Form;
   enableIntro?: boolean | null;
+  testImportMaps3?: boolean | null;
   introContent?: {
     root: {
       type: string;
@@ -1004,6 +1009,7 @@ export interface PayloadMigration {
  */
 export interface PagesSelect<T extends boolean = true> {
   title?: T;
+  testImportMaps4?: T;
   hero?:
     | T
     | {
@@ -1129,6 +1135,7 @@ export interface ArchiveBlockSelect<T extends boolean = true> {
 export interface FormBlockSelect<T extends boolean = true> {
   form?: T;
   enableIntro?: T;
+  testImportMaps3?: T;
   introContent?: T;
   id?: T;
   blockName?: T;

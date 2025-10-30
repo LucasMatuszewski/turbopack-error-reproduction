@@ -23,6 +23,12 @@ export const FormBlock: Block = {
       label: 'Enable Intro Content',
     },
     {
+      name: 'testImportMaps3',
+      type: 'checkbox',
+      label: 'Test Import Maps 3',
+      defaultValue: false,
+    },
+    {
       name: 'introContent',
       type: 'richText',
       admin: {

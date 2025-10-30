@@ -59,6 +59,16 @@ export const Pages: CollectionConfig<'pages'> = {
       name: 'title',
       type: 'text',
       required: true,
+      admin: {
+        description: 'This is a test description',
+      },
+    },
+
+    {
+      name: 'testImportMaps4',
+      type: 'checkbox',
+      label: 'Test Import Maps 4',
+      defaultValue: false,
     },
     {
       type: 'tabs',
